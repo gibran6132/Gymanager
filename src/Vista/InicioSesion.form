@@ -1,0 +1,374 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="Vista.InicioSesion">
+  <grid id="main" binding="Main" layout-manager="GridLayoutManager" row-count="1" column-count="2" same-size-horizontally="true" same-size-vertically="false" hgap="0" vgap="0">
+    <margin top="0" left="0" bottom="0" right="0"/>
+    <constraints>
+      <xy x="20" y="20" width="980" height="620"/>
+    </constraints>
+    <properties>
+      <background color="-1381654"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <grid id="marca" layout-manager="GridLayoutManager" row-count="7" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="0" vgap="0">
+        <margin top="45" left="40" bottom="45" right="40"/>
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-15774591"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <vspacer id="marcaEspacioSuperior">
+            <constraints>
+              <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+            </constraints>
+          </vspacer>
+          <component id="tituloMarca" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="Britannic Bold" size="34" style="2"/>
+              <foreground color="-29630"/>
+              <horizontalAlignment value="0"/>
+              <text value="GYMANAGER"/>
+            </properties>
+          </component>
+          <vspacer id="marcaSeparadorUno">
+            <constraints>
+              <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                <preferred-size width="-1" height="20"/>
+              </grid>
+            </constraints>
+          </vspacer>
+          <component id="logo" class="javax.swing.JLabel" binding="lblLogo">
+            <constraints>
+              <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false">
+                <preferred-size width="230" height="230"/>
+              </grid>
+            </constraints>
+            <properties>
+              <horizontalAlignment value="0"/>
+              <text value=""/>
+            </properties>
+          </component>
+          <vspacer id="marcaSeparadorDos">
+            <constraints>
+              <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                <preferred-size width="-1" height="20"/>
+              </grid>
+            </constraints>
+          </vspacer>
+          <component id="mensajeMarca" class="javax.swing.JLabel">
+            <constraints>
+              <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+            </constraints>
+            <properties>
+              <font name="SansSerif" size="17" style="0"/>
+              <foreground color="-1"/>
+              <horizontalAlignment value="0"/>
+              <text value="Administración de tu gimnasio"/>
+            </properties>
+          </component>
+          <vspacer id="marcaEspacioInferior">
+            <constraints>
+              <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+            </constraints>
+          </vspacer>
+        </children>
+      </grid>
+      <grid id="contenido" binding="pnlContenido" layout-manager="CardLayout" hgap="0" vgap="0">
+        <margin top="0" left="0" bottom="0" right="0"/>
+        <constraints>
+          <grid row="0" column="1" row-span="1" col-span="1" vsize-policy="3" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-1381654"/>
+        </properties>
+        <border type="none"/>
+        <children>
+          <grid id="acceso" binding="pnlAcceso" layout-manager="GridLayoutManager" row-count="11" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="0" vgap="0">
+            <margin top="42" left="55" bottom="32" right="55"/>
+            <constraints>
+              <card name="acceso"/>
+            </constraints>
+            <properties>
+              <background color="-1381654"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="tituloAcceso" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="28" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Iniciar sesión"/>
+                </properties>
+              </component>
+              <component id="subtituloAcceso" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="0"/>
+                  <foreground color="-10855846"/>
+                  <text value="Ingresa tus datos para continuar"/>
+                </properties>
+              </component>
+              <vspacer id="accesoSeparadorTitulo">
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="24"/>
+                  </grid>
+                </constraints>
+              </vspacer>
+              <component id="etiquetaNombreAcceso" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Nombre"/>
+                </properties>
+              </component>
+              <component id="nombreAcceso" class="javax.swing.JTextField" binding="txtNombreAcceso">
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="300" height="38"/>
+                  </grid>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="15" style="0"/>
+                </properties>
+              </component>
+              <vspacer id="accesoSeparadorCampo">
+                <constraints>
+                  <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="13"/>
+                  </grid>
+                </constraints>
+              </vspacer>
+              <component id="etiquetaContrasenaAcceso" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Contraseña"/>
+                </properties>
+              </component>
+              <component id="contrasenaAcceso" class="javax.swing.JPasswordField" binding="txtContrasenaAcceso">
+                <constraints>
+                  <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="300" height="38"/>
+                  </grid>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="15" style="0"/>
+                </properties>
+              </component>
+              <vspacer id="accesoSeparadorBoton">
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="14"/>
+                  </grid>
+                </constraints>
+              </vspacer>
+              <component id="ingresar" class="javax.swing.JButton" binding="btnIngresar">
+                <constraints>
+                  <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="39"/>
+                  </grid>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <text value="INGRESAR"/>
+                </properties>
+              </component>
+              <grid id="pieAcceso" layout-manager="GridLayoutManager" row-count="2" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="0" vgap="0">
+                <margin top="10" left="0" bottom="0" right="0"/>
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="7" hsize-policy="3" anchor="0" fill="3" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <background color="-1381654"/>
+                </properties>
+                <border type="none"/>
+                <children>
+                  <component id="mostrarRegistro" class="javax.swing.JButton" binding="btnMostrarRegistro">
+                    <constraints>
+                      <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                    <properties>
+                      <text value="Crear una cuenta"/>
+                    </properties>
+                  </component>
+                  <vspacer id="accesoEspacioInferior">
+                    <constraints>
+                      <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+                    </constraints>
+                  </vspacer>
+                </children>
+              </grid>
+            </children>
+          </grid>
+          <grid id="registro" binding="pnlRegistro" layout-manager="GridLayoutManager" row-count="16" column-count="1" same-size-horizontally="false" same-size-vertically="false" hgap="0" vgap="0">
+            <margin top="32" left="55" bottom="24" right="55"/>
+            <constraints>
+              <card name="registro"/>
+            </constraints>
+            <properties>
+              <background color="-1381654"/>
+            </properties>
+            <border type="none"/>
+            <children>
+              <component id="tituloRegistro" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="0" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="28" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Crear cuenta"/>
+                </properties>
+              </component>
+              <component id="subtituloRegistro" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="0"/>
+                  <foreground color="-10855846"/>
+                  <text value="Registra al usuario que administrará el sistema"/>
+                </properties>
+              </component>
+              <vspacer id="registroSeparadorTitulo">
+                <constraints>
+                  <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="15"/>
+                  </grid>
+                </constraints>
+              </vspacer>
+              <component id="etiquetaNombreRegistro" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Nombre"/>
+                </properties>
+              </component>
+              <component id="nombreRegistro" class="javax.swing.JTextField" binding="txtNombreRegistro">
+                <constraints>
+                  <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="300" height="34"/>
+                  </grid>
+                </constraints>
+                <properties/>
+              </component>
+              <component id="etiquetaApellidoRegistro" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Apellido"/>
+                </properties>
+              </component>
+              <component id="apellidoRegistro" class="javax.swing.JTextField" binding="txtApellidoRegistro">
+                <constraints>
+                  <grid row="6" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="300" height="34"/>
+                  </grid>
+                </constraints>
+                <properties/>
+              </component>
+              <component id="etiquetaCorreoRegistro" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Correo"/>
+                </properties>
+              </component>
+              <component id="correoRegistro" class="javax.swing.JTextField" binding="txtCorreoRegistro">
+                <constraints>
+                  <grid row="8" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="300" height="34"/>
+                  </grid>
+                </constraints>
+                <properties/>
+              </component>
+              <component id="etiquetaContrasenaRegistro" class="javax.swing.JLabel">
+                <constraints>
+                  <grid row="9" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <foreground color="-15774591"/>
+                  <text value="Contraseña"/>
+                </properties>
+              </component>
+              <component id="contrasenaRegistro" class="javax.swing.JPasswordField" binding="txtContrasenaRegistro">
+                <constraints>
+                  <grid row="10" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="300" height="34"/>
+                  </grid>
+                </constraints>
+                <properties/>
+              </component>
+              <vspacer id="registroSeparadorBoton">
+                <constraints>
+                  <grid row="11" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="10"/>
+                  </grid>
+                </constraints>
+              </vspacer>
+              <component id="crearCuenta" class="javax.swing.JButton" binding="btnCrearCuenta">
+                <constraints>
+                  <grid row="12" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="39"/>
+                  </grid>
+                </constraints>
+                <properties>
+                  <font name="SansSerif" size="13" style="1"/>
+                  <text value="REGISTRAR"/>
+                </properties>
+              </component>
+              <vspacer id="registroSeparadorEnlace">
+                <constraints>
+                  <grid row="13" column="0" row-span="1" col-span="1" vsize-policy="1" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false">
+                    <preferred-size width="-1" height="6"/>
+                  </grid>
+                </constraints>
+              </vspacer>
+              <component id="volverAcceso" class="javax.swing.JButton" binding="btnVolverAcceso">
+                <constraints>
+                  <grid row="14" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+                </constraints>
+                <properties>
+                  <text value="Ya tengo una cuenta"/>
+                </properties>
+              </component>
+              <vspacer id="registroEspacioInferior">
+                <constraints>
+                  <grid row="15" column="0" row-span="1" col-span="1" vsize-policy="6" hsize-policy="1" anchor="0" fill="2" indent="0" use-parent-layout="false"/>
+                </constraints>
+              </vspacer>
+            </children>
+          </grid>
+        </children>
+      </grid>
+    </children>
+  </grid>
+</form>
