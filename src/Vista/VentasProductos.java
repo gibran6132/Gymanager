@@ -51,6 +51,8 @@ public class VentasProductos {
         tablaPedido = new JTable(modeloPedido);
         EstiloTabla.aplicar(tablaCatalogo);
         EstiloTabla.aplicar(tablaPedido);
+        tablaCatalogo.setRowSelectionAllowed(true);
+        tablaCatalogo.setColumnSelectionAllowed(false);
     }
 
     public VentasProductos() {
@@ -73,6 +75,16 @@ public class VentasProductos {
                 }
             }
         });
+        tablaCatalogo.getInputMap(
+                JComponent.WHEN_ANCESTOR_OF_FOCUSED_COMPONENT).put(
+                KeyStroke.getKeyStroke("ENTER"), "agregarProductoSeleccionado");
+        tablaCatalogo.getActionMap().put(
+                "agregarProductoSeleccionado", new AbstractAction() {
+                    @Override
+                    public void actionPerformed(java.awt.event.ActionEvent e) {
+                        agregarSeleccionado();
+                    }
+                });
         btnQuitar.addActionListener(e -> quitarUnidad());
         btnCancelar.addActionListener(e -> cancelarPedido());
         btnFinalizar.addActionListener(e -> finalizarPedido());
@@ -195,25 +207,11 @@ public class VentasProductos {
     }
 
     private void editarProducto() {
-        int filaVista = tablaCatalogo.getSelectedRow();
-        if (filaVista < 0) {
-            mensaje("Seleccione un producto del catalogo.",
-                    JOptionPane.WARNING_MESSAGE);
-            return;
-        }
-        int fila = tablaCatalogo.convertRowIndexToModel(filaVista);
-        int id = Integer.parseInt(
-                modeloCatalogo.getValueAt(fila, 0).toString());
-        PojoProducto original = null;
-        for (PojoProducto producto : catalogo) {
-            if (producto.getIdProducto() == id) {
-                original = producto;
-                break;
-            }
-        }
+        PojoProducto original = obtenerProductoSeleccionado();
         if (original == null) {
             return;
         }
+        int id = original.getIdProducto();
 
         JTextField nombre = new JTextField(original.getNombre());
         JTextArea descripcion = new JTextArea(
@@ -291,21 +289,42 @@ public class VentasProductos {
     }
 
     private void agregarSeleccionado() {
+        PojoProducto producto = obtenerProductoSeleccionado();
+        if (producto != null) {
+            agregarAlPedido(producto);
+        }
+    }
+
+    private PojoProducto obtenerProductoSeleccionado() {
         int filaVista = tablaCatalogo.getSelectedRow();
         if (filaVista < 0) {
             mensaje("Seleccione un producto del catalogo.",
                     JOptionPane.WARNING_MESSAGE);
-            return;
+            return null;
         }
         int fila = tablaCatalogo.convertRowIndexToModel(filaVista);
-        int id = Integer.parseInt(
-                modeloCatalogo.getValueAt(fila, 0).toString());
-        for (PojoProducto producto : catalogo) {
-            if (producto.getIdProducto() == id) {
-                agregarAlPedido(producto);
-                return;
-            }
+        Object valorId = modeloCatalogo.getValueAt(fila, 0);
+        int id;
+        try {
+            id = valorId instanceof Number
+                    ? ((Number) valorId).intValue()
+                    : Integer.parseInt(valorId.toString());
+        } catch (Exception e) {
+            mensaje("No se pudo identificar el producto seleccionado.",
+                    JOptionPane.ERROR_MESSAGE);
+            return null;
         }
+
+        PojoProducto producto = crud.buscarPorId(id);
+        if (producto == null) {
+            String detalle = crud.getUltimoError().isEmpty()
+                    ? "El producto seleccionado ya no existe. " +
+                    "Actualice el catalogo."
+                    : "No se pudo consultar el producto:\n" +
+                    crud.getUltimoError();
+            mensaje(detalle, JOptionPane.WARNING_MESSAGE);
+        }
+        return producto;
     }
 
     private void agregarAlPedido(PojoProducto producto) {
